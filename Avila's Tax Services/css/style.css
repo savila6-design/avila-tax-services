@@ -1,0 +1,148 @@
+/* General Page Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f6f8;
+    color: #333333;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: #14283f !important;
+    padding: 15px;
+}
+
+.navbar-brand {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-link:hover {
+    background-color: #304b68;
+    border-radius: 5px;
+}
+
+/* Main Content */
+main {
+    flex: 1;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5 {
+    color: #14283f;
+}
+
+h1 {
+    font-weight: bold;
+}
+
+p {
+    line-height: 1.6;
+}
+
+/* Images */
+img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+/* Services Page Image */
+.tax-image {
+    width: 80%;
+    max-width: 450px;
+    height: auto;
+    display: block;
+    margin: 0 auto 15px;
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: #14283f;
+    border-color: #14283f;
+}
+
+.btn-primary:hover {
+    background-color: #304b68;
+    border-color: #304b68;
+}
+
+/* Service Cards */
+.card {
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+}
+
+.card-body {
+    padding: 25px;
+}
+
+.card p {
+    margin-bottom: 0;
+}
+
+/* Homepage Benefits */
+.benefits {
+    list-style-type: none;
+    padding: 0;
+}
+
+.benefits li {
+    padding: 10px;
+    color: #14283f;
+    font-weight: bold;
+}
+
+.benefits li::before {
+    content: "✓ ";
+    margin-right: 8px;
+}
+
+/* Consultation Section */
+.consultation {
+    background-color: #14283f;
+    color: white;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+.consultation h2 {
+    color: white;
+}
+
+.consultation .btn {
+    color: #14283f;
+    font-weight: bold;
+}
+
+/* Contact Form */
+form {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid #dddddd;
+}
+
+.form-label {
+    font-weight: bold;
+}
+
+/* Frequently Asked Questions */
+#faqSection {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* Footer */
+footer {
+    background-color: #14283f !important;
+}
+
+footer p {
+    margin: 0;
+}
